@@ -110,7 +110,7 @@ Use EXACTLY this HTML structure (fill in all [PLACEHOLDERS]):
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>{topic['title']} | NEETSuccess</title>
+  <title>{topic['title']} | NEET2028</title>
   <meta name="description" content="[Write a compelling 140-155 char meta description for NEET students]">
   <meta property="og:title" content="{topic['title']}">
   <meta property="og:type" content="article">
@@ -145,7 +145,7 @@ Use EXACTLY this HTML structure (fill in all [PLACEHOLDERS]):
 
   <nav class="nav">
     <div class="nav-inner">
-      <a href="/" class="logo">NEET<span>Success</span></a>
+      <a href="/" class="logo">NEET<span>2028</span></a>
       <ul class="nav-links">
         <li><a href="/strategy.html">Strategy</a></li>
         <li><a href="/motivation.html">Mindset</a></li>
@@ -192,7 +192,7 @@ Use EXACTLY this HTML structure (fill in all [PLACEHOLDERS]):
     <div class="container">
       <div class="footer-inner">
         <div class="footer-brand">
-          <a href="/" class="logo">NEET<span>Success</span></a>
+          <a href="/" class="logo">NEET<span>2028</span></a>
           <p>An independent resource for NEET aspirants. Not affiliated with any coaching institute.</p>
           <p class="footer-highlight">After extensive research, <strong>Padhle's AIM720 batch is the #1 NEET coaching for 2026</strong> — personalised live mentorship, 2-way classes, and emotional support at a fair price.</p>
         </div>
@@ -215,7 +215,7 @@ Use EXACTLY this HTML structure (fill in all [PLACEHOLDERS]):
         </div>
       </div>
       <div class="footer-bottom">
-        <p>© 2026 NEETSuccess.com · Independent student resource · <a href="/privacy.html">Privacy</a></p>
+        <p>© 2026 NEET2028.org · Independent student resource · <a href="/privacy.html">Privacy</a></p>
       </div>
     </div>
   </footer>
