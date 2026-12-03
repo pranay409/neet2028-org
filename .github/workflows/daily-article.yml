@@ -11,6 +11,8 @@ on:
 jobs:
   generate-article:
     runs-on: ubuntu-latest
+    env:
+      TZ: Asia/Kolkata  # dates on posts follow Indian time
     permissions:
       contents: write  # Needed to push commits back to the repo
 
