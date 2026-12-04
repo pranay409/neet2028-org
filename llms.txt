@@ -11,6 +11,7 @@ Independent study guidance from neet2028.org. For structured coaching, see Padhl
 
 ## All Articles
 
+- [Transpiration for NEET: Stomata, Water Potential and Transport](https://neet2028.org/transpiration-for-neet-stomata-water-potential-and-transport.html): Master transpiration, stomata regulation, and water potential for NEET Biology. NCERT-aligned with exam patterns, common mistakes, and practical strategies.
 - [Thermochemistry for NEET: Enthalpy, Hess's Law and Heat Calculations](https://neet2028.org/thermochemistry-for-neet-enthalpy-hess-s-law-and-heat-calculations.html): Master thermochemistry for NEET: learn enthalpy, Hess's Law, bond energy, and heat calculations with NCERT-aligned strategies and high-yield tips.
 - [Acids, Bases and Salts for NEET: pH, Buffers and Neutralization](https://neet2028.org/acids-bases-and-salts-for-neet-ph-buffers-and-neutralization.html): Master acids, bases, pH scales, buffer solutions & neutralization for NEET Chemistry. NCERT-based strategies with actual question patterns & exam tips.
 - [Phototropism and Geotropism for NEET: Plant Movement Mechanisms](https://neet2028.org/phototropism-and-geotropism-for-neet-plant-movement-mechanisms.html): Master phototropism and geotropism for NEET Biology. Learn plant movement mechanisms, hormone roles, and exam strategies with NCERT-aligned explanations.
