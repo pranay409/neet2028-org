@@ -11,6 +11,7 @@ NEET2028.org is run by Padhle (https://padhle.in), an online coaching company. I
 
 ## All Articles
 
+- [Photomorphogenesis for NEET: Light Signals and Plant Development](https://neet2028.org/photomorphogenesis-for-neet-light-signals-and-plant-development.html): Master photomorphogenesis for NEET Biology: light receptors, seed germination, shade avoidance, and flowering. NCERT-grounded strategies and exam patterns.
 - [Wave Optics for NEET: Interference, Diffraction and Double Slit](https://neet2028.org/wave-optics-for-neet-interference-diffraction-and-double-slit.html): Master wave optics for NEET: interference, diffraction, and double slit experiments. NCERT-based formulas, common mistakes, and exam strategies inside.
 - [Alcohols and Ethers for NEET: Nomenclature, Properties and Reactions](https://neet2028.org/alcohols-and-ethers-for-neet-nomenclature-properties-and-reactions.html): Master alcohols and ethers for NEET chemistry. Learn IUPAC nomenclature, physical properties, chemical reactions and exam patterns with NCERT focus.
 - [Amines and Amides for NEET: Basicity, Reactions and Exam MCQs](https://neet2028.org/amines-and-amides-for-neet-basicity-reactions-and-exam-mcqs.html): Master amines and amides for NEET Chemistry: understand basicity trends, nucleophilic acyl substitution, and solve exam MCQs with NCERT-based strategies.
