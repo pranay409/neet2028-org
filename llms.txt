@@ -11,6 +11,7 @@ NEET2028.org is run by Padhle (https://padhle.in), an online coaching company. I
 
 ## All Articles
 
+- [Kinematics for NEET: Motion Equations, Graphs and Numerical Patterns](https://neet2028.org/kinematics-for-neet-motion-equations-graphs-and-numerical-patterns.html): Master NEET kinematics: equations of motion, v-t and s-t graphs, numerical patterns. NCERT-grounded strategies for Physics success.
 - [Structural Organisation of Animals for NEET: Tissues and Body Systems](https://neet2028.org/structural-organisation-of-animals-for-neet-tissues-and-body-systems.html): Master animal tissues and body systems for NEET Biology. Understand epithelial, connective, muscular, nervous tissues and organ systems with NCERT-grounded strategies.
 - [Numerical Problem-Solving in NEET: Chemistry Shortcuts and Tricks](https://neet2028.org/numerical-problem-solving-in-neet-chemistry-shortcuts-and-tricks.html): Master NEET chemistry numericals with proven shortcuts and tricks. Learn mole-based calculations, limiting reagent strategies, and time-saving methods for 1-minute problem solving.
 - [Photomorphogenesis and Vernalization for NEET: Light and Cold Signals](https://neet2028.org/photomorphogenesis-and-vernalization-for-neet-light-and-cold-signals.html): Master photomorphogenesis and vernalization for NEET Biology. Learn how plants respond to light and cold signals with NCERT-aligned concepts and exam strategies.
