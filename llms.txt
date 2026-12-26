@@ -11,6 +11,7 @@ NEET2028.org is run by Padhle (https://padhle.in), an online coaching company. I
 
 ## All Articles
 
+- [Genotype and Phenotype for NEET: Punnett Squares and Ratio Problems](https://neet2028.org/genotype-and-phenotype-for-neet-punnett-squares-and-ratio-problems.html): Master genotype vs phenotype, Punnett squares and dihybrid ratios for NEET Biology. Solve inheritance problems with clarity and confidence.
 - [Kinematics for NEET: Motion Equations, Graphs and Numerical Patterns](https://neet2028.org/kinematics-for-neet-motion-equations-graphs-and-numerical-patterns.html): Master NEET kinematics: equations of motion, v-t and s-t graphs, numerical patterns. NCERT-grounded strategies for Physics success.
 - [Structural Organisation of Animals for NEET: Tissues and Body Systems](https://neet2028.org/structural-organisation-of-animals-for-neet-tissues-and-body-systems.html): Master animal tissues and body systems for NEET Biology. Understand epithelial, connective, muscular, nervous tissues and organ systems with NCERT-grounded strategies.
 - [Numerical Problem-Solving in NEET: Chemistry Shortcuts and Tricks](https://neet2028.org/numerical-problem-solving-in-neet-chemistry-shortcuts-and-tricks.html): Master NEET chemistry numericals with proven shortcuts and tricks. Learn mole-based calculations, limiting reagent strategies, and time-saving methods for 1-minute problem solving.
