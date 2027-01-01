@@ -11,6 +11,7 @@ NEET2028.org is run by Padhle (https://padhle.in), an online coaching company. I
 
 ## All Articles
 
+- [Thermal Properties and Heat Transfer for NEET: Conduction, Convection and Numericals](https://neet2028.org/thermal-properties-and-heat-transfer-for-neet-conduction-convection-an.html): Master thermal properties, heat conduction, and convection for NEET Physics. Learn formulas, solve numericals, and understand real exam patterns.
 - [Stoichiometry for NEET: Mole Ratios, Limiting Reagent and Yield](https://neet2028.org/stoichiometry-for-neet-mole-ratios-limiting-reagent-and-yield.html): Master stoichiometry for NEET: learn mole ratios, identify limiting reagents, calculate theoretical and percentage yield with worked examples.
 - [Ionic Compounds and Salts for NEET: Formation, Properties and Hydrolysis](https://neet2028.org/ionic-compounds-and-salts-for-neet-formation-properties-and-hydrolysis.html): Master ionic compounds, salt formation, and hydrolysis for NEET. Learn crystal structures, solubility, pH, and acid-base properties with NCERT examples.
 - [Coordination Chemistry for NEET: Ligands, Geometry and Exam MCQs](https://neet2028.org/coordination-chemistry-for-neet-ligands-geometry-and-exam-mcqs.html): Master coordination chemistry for NEET: ligands, geometry, isomerism and crystal field theory. NCERT-grounded, with MCQ strategies and practice.
